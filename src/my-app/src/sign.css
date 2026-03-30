@@ -1,0 +1,35 @@
+.sec1{
+    width:400px;
+    height:500px;
+    border: 1px solid white;
+    background:linear-gradient(rgb(20, 20, 20),rgb(54, 95, 54));
+    margin-left:35%;
+    margin-top:70px;
+    border-radius:30px;
+    padding:10px;
+}
+.sec1 h1{
+    font-style:bold;
+    color:antiquewhite;
+    font-size:35px;
+}
+.form{
+    width:200px;
+    height:30px;
+    align-items:center;
+    margin-bottom:30px;
+}
+.info{
+    position:absolute;
+    
+}
+.click{
+    display:flex;
+    margin-left:155px;
+    width:80px;
+    height:40px;
+    border-radius:20px;
+    align-items:center;
+    justify-content:center;
+    margin-top:100px;
+}

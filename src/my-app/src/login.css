@@ -1,0 +1,30 @@
+.login{
+    width:400px;
+    height:400px;
+    background:linear-gradient(rgb(44, 44, 66),rgb(22, 21, 21));
+    border-radius:20px;
+   align-items:center;
+   margin-left:30%;
+   margin-top:10%;
+}
+.lis{
+    display:flex;
+    position:relative;
+    margin-left:15px;
+    gap:41px;
+    margin-top:40px;
+}
+.lis2{
+    display:flex;
+    position:relative;
+    margin-left:15px;
+    gap:10px;
+    margin-top:40px;
+}
+.btn5{
+    margin-top:40px;
+    width:80px;
+    height:30px;
+    border-radius:30px;
+    background:linear-gradient(rgb(55, 55, 83),rgb(63, 57, 57));
+}

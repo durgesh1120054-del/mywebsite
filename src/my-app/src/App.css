@@ -1,0 +1,177 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background:  radial-gradient(circle at 20% 30%, rgba(0, 255, 255, 0.08), transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(255, 0, 255, 0.08), transparent 40%),
+    linear-gradient(135deg, #000000, #0a0a0a, #111111);
+    color: white;
+
+  /* Optional layered glow (makes it look premium) */
+  background-attachment: fixed;
+  background-size: 400% 400%; 
+
+}
+.Animation{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+}
+.blob{
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  background:radial-gradient( #00ffff, #ff00ff);
+  filter: blur(80px);
+  opacity: 1;
+  position: absolute;
+top: 50%;
+left: 40%;
+  animation:move 10s infinite;
+}
+.anime{
+  position:absolute;
+  width:250px;
+  height:250px;
+  border-radius:50%;
+  background:conic-gradient(rgb(196, 58, 58),rgb(177, 177, 52));
+  filter:blur(40px);
+  opacity:1;
+  animation:opp 10s infinite;
+  top:80%;
+  right:80%;
+}
+
+@keyframes move{
+  0%{transform:rotate(0deg) translate(220px) rotate(0deg)}
+  100%{transform:rotate(360deg) translate3d(200px,100px) rotate(-360deg);}
+}
+@keyframes opp{
+  0%{transform:rotate(0deg) translate(120px) rotate(0deg)}
+  100%{transform:rotate(-360deg) translate(120px) rotate(360deg);}
+}
+
+.mainbar{
+  display:flex;
+  position:relative;
+  z-index:1;
+}
+.navbar{
+  border:1px solid rgba(255, 255, 255, 0.74);
+  border-radius:100px;
+  width:1000px;
+  margin-left:80px;
+  margin-top:30px;
+  height:40px;
+    align-items:center;
+  display:flex;
+  gap:40px;
+  padding-left:40px;
+  color:white
+}
+.in{
+  color:whitesmoke;
+  font-style:bold;
+  text-decoration:none;
+}
+
+.log{
+  margin-left:650px;
+  color:whitesmoke;
+  font-style:bold;
+  text-decoration:none;
+}
+.navbtn{
+  height:50px;
+  margin-top:27px;
+  width:100px;
+  border-radius:100px
+}
+.sec{
+  padding-left:20px;
+  border:1px solid white;
+  width:1000px;
+  height:550px;
+  border-radius:30px;
+  margin-left:150px;
+  margin-top:20px;
+  background:conic-gradient(rgb(24, 22, 22),rgb(70, 64, 64),rgb(20, 18, 20),rgb(18, 18, 24));
+  backdrop-filter:blur(100px);
+  position:relative;
+  z-index:1;
+}
+.sec h1{
+  margin:0;
+  margin-top:30px;
+  color:aliceblue;
+  font-style:bold;
+  line-height:1.2;
+  font-weight:500;
+}
+.sec button{
+  width:100px;
+  height:45px;
+  border-radius:20px;
+  background:radial-gradient(rgb(179, 156, 156),rgb(29, 27, 27),transparent 10%);
+  color:whitesmoke;
+  margin-top:240px;
+  font-style:bold;
+  font-weight:400;
+
+}
+.card1{
+  width:600px;
+  height:250px;
+  border:2px solid white;
+  border-radius:30px;
+  margin-top:100px;
+  margin-left:40px;
+  background:linear-gradient(black,rgb(63, 63, 97),rgb(133, 74, 74));
+  backdrop-filter:blur(100px)
+}
+.card1 h2{
+  color:whitesmoke;
+  font-style:bold;
+}
+.card2{
+   width:600px;
+  height:250px;
+  border:2px solid white;
+  border-radius:30px;
+  margin-top:100px;
+  margin-left:700px;
+  background:linear-gradient(black,rgb(63, 63, 97),rgb(133, 74, 74));
+}
+.card2 h3{
+  color:whitesmoke;
+  font-style:bold;
+}
+.card3{
+  width:600px;
+  height:250px;
+  border:2px solid white;
+  border-radius:30px;
+  margin-top:100px;
+  margin-left:40px;
+  background:linear-gradient(black,rgb(63, 63, 97),rgb(133, 74, 74));
+}
+.card3 h4{
+  color:whitesmoke;
+  font-style:bold;
+}
+.card4{
+   width:600px;
+  height:250px;
+  border:2px solid white;
+  border-radius:30px;
+  margin-top:100px;
+  margin-left:700px;
+  background:linear-gradient(black,rgb(63, 63, 97),rgb(133, 74, 74));
+}
+@keyframes borderMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
